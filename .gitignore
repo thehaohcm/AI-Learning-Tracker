@@ -1,0 +1,14 @@
+# Environment Variables
+.env
+
+# Binaries
+main
+api
+ai-learning-tracker
+
+# OS specific
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
